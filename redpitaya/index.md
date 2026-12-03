@@ -65,7 +65,7 @@ con la versión armónica del lock-in y [Lock-in+PID SQ](#lock-in-pid-sq) con la
 <div class="download-box">
   <i class="fa fa-download download-icon" aria-hidden="true"></i>
   <div class="download-list">
-  {% include download-badge.html file="lock_in+pid-2.2.18-37-devbuild.tar.gz" label="Lock-in+PID v2.2.18-37" %} {% include download-badge.html file="lock_in+pid-2.2.18-37-devbuild.zip" label="Lock-in+PID v2.2.18-37" %}<br />
+  {% include download-badge.html file="lock_in+pid-2.2.20-39-devbuild.tar.gz" label="Lock-in+PID v2.2.20-39" %} {% include download-badge.html file="lock_in+pid-2.2.20-39-devbuild.zip" label="Lock-in+PID v2.2.20-39" %}<br />
   {% include download-badge.html file="lock_in+pid-0.2.4-11-devbuild.tar.gz" label="Lock-in+PID v0.2.4-11" %} {% include download-badge.html file="lock_in+pid-0.2.4-11-devbuild.zip" label="Lock-in+PID v0.2.4-11" %}
   </div>
 </div>
@@ -79,7 +79,7 @@ Lock-in armónico hasta 50 kHz, filtros PID y control de lock.
 <div class="download-box">
   <i class="fa fa-download download-icon" aria-hidden="true"></i>
   <div class="download-list">
-  {% include download-badge.html file="lock_in+pid_harmonic-2.3.33-76-devbuild.tar.gz" label="Lock-in+PID H v2.3.33-76" %} {% include download-badge.html file="lock_in+pid_harmonic-2.3.33-76-devbuild.zip" label="Lock-in+PID H v2.3.33-76" %}<br />
+  {% include download-badge.html file="lock_in+pid_harmonic-2.3.35-79-devbuild.tar.gz" label="Lock-in+PID H v2.3.35-79" %} {% include download-badge.html file="lock_in+pid_harmonic-2.3.35-79-devbuild.zip" label="Lock-in+PID H v2.3.35-79" %}<br />
   {% include download-badge.html file="lock_in+pid_harmonic-0.3.11-17-devbuild.tar.gz" label="Lock-in+PID H v0.3.11-17" %} {% include download-badge.html file="lock_in+pid_harmonic-0.3.11-17-devbuild.zip" label="Lock-in+PID H v0.3.11-17" %}
   </div>
 </div>
@@ -93,7 +93,7 @@ Derivada de [Lock-in+PID H](#lock-in-pid-h). Lock-in con referencia DDS por frec
 <div class="download-box">
   <i class="fa fa-download download-icon" aria-hidden="true"></i>
   <div class="download-list">
-  {% include download-badge.html file="lock_in+pid_plus-2.2.2-22-devbuild.tar.gz" label="Lock-in+PID Plus v2.2.2-22" %} {% include download-badge.html file="lock_in+pid_plus-2.2.2-22-devbuild.zip" label="Lock-in+PID Plus v2.2.2-22" %}
+  {% include download-badge.html file="lock_in+pid_plus-2.2.4-24-devbuild.tar.gz" label="Lock-in+PID Plus v2.2.4-24" %} {% include download-badge.html file="lock_in+pid_plus-2.2.4-24-devbuild.zip" label="Lock-in+PID Plus v2.2.4-24" %}
   </div>
 </div>
 
@@ -106,7 +106,7 @@ Versión de Lock-in+PID únicamente con el lock-in cuadrado (rápido).
 <div class="download-box">
   <i class="fa fa-download download-icon" aria-hidden="true"></i>
   <div class="download-list">
-  {% include download-badge.html file="lock_in+pid_square-2.0.12-23-devbuild.tar.gz" label="Lock-in+PID SQ v2.0.12-23" %} {% include download-badge.html file="lock_in+pid_square-2.0.12-23-devbuild.zip" label="Lock-in+PID SQ v2.0.12-23" %}
+  {% include download-badge.html file="lock_in+pid_square-2.0.14-25-devbuild.tar.gz" label="Lock-in+PID SQ v2.0.14-25" %} {% include download-badge.html file="lock_in+pid_square-2.0.14-25-devbuild.zip" label="Lock-in+PID SQ v2.0.14-25" %}
   </div>
 </div>
 
@@ -119,7 +119,7 @@ Variante de Lock-in+PID H que llega hasta 1 MHz.
 <div class="download-box">
   <i class="fa fa-download download-icon" aria-hidden="true"></i>
   <div class="download-list">
-  {% include download-badge.html file="lock_in+pid_harmonic_hf-2.3.23-29-devbuild.tar.gz" label="Lock-in+PID H HF v2.3.23-29" %} {% include download-badge.html file="lock_in+pid_harmonic_hf-2.3.23-29-devbuild.zip" label="Lock-in+PID H HF v2.3.23-29" %}<br />
+  {% include download-badge.html file="lock_in+pid_harmonic_hf-2.3.25-31-devbuild.tar.gz" label="Lock-in+PID H HF v2.3.25-31" %} {% include download-badge.html file="lock_in+pid_harmonic_hf-2.3.25-31-devbuild.zip" label="Lock-in+PID H HF v2.3.25-31" %}<br />
   {% include download-badge.html file="lock_in+pid_harmonic_hf-0.3.9-7-devbuild.tar.gz" label="Lock-in+PID H HF v0.3.9-7" %} {% include download-badge.html file="lock_in+pid_harmonic_hf-0.3.9-7-devbuild.zip" label="Lock-in+PID H HF v0.3.9-7" %}
   </div>
 </div>
@@ -133,7 +133,7 @@ Demoduladores lock-in que comparten un mismo oscilador local, filtros PID y cont
 <div class="download-box">
   <i class="fa fa-download download-icon" aria-hidden="true"></i>
   <div class="download-list">
-  {% include download-badge.html file="lock_in+pid_harmonic2-2.4.16-31-devbuild.tar.gz" label="Lock-in+PID H2 v2.4.16-31" %} {% include download-badge.html file="lock_in+pid_harmonic2-2.4.16-31-devbuild.zip" label="Lock-in+PID H2 v2.4.16-31" %}<br />
+  {% include download-badge.html file="lock_in+pid_harmonic2-2.4.18-33-devbuild.tar.gz" label="Lock-in+PID H2 v2.4.18-33" %} {% include download-badge.html file="lock_in+pid_harmonic2-2.4.18-33-devbuild.zip" label="Lock-in+PID H2 v2.4.18-33" %}<br />
   {% include download-badge.html file="lock_in+pid_harmonic2-0.4.2-10-devbuild.tar.gz" label="Lock-in+PID H2 v0.4.2-10" %} {% include download-badge.html file="lock_in+pid_harmonic2-0.4.2-10-devbuild.zip" label="Lock-in+PID H2 v0.4.2-10" %}
   </div>
 </div>
@@ -150,7 +150,7 @@ Versión extendida de la aplicación de osciloscopio libre de la comunidad de Re
 <div class="download-box">
   <i class="fa fa-download download-icon" aria-hidden="true"></i>
   <div class="download-list">
-  {% include download-badge.html file="scope++-1.1.1-4-devbuild.tar.gz" label="Scope++ v1.1.1-4" %} {% include download-badge.html file="scope++-1.1.1-4-devbuild.zip" label="Scope++ v1.1.1-4" %}
+  {% include download-badge.html file="scope++-1.1.4-8-devbuild.tar.gz" label="Scope++ v1.1.4-8" %} {% include download-badge.html file="scope++-1.1.4-8-devbuild.zip" label="Scope++ v1.1.4-8" %}
   </div>
 </div>
 
@@ -163,7 +163,7 @@ Simulador de picos espectrales, para probar barridos y lockeos.
 <div class="download-box">
   <i class="fa fa-download download-icon" aria-hidden="true"></i>
   <div class="download-list">
-  {% include download-badge.html file="dummy_simulator-0.1.4-7-devbuild.tar.gz" label="Dummy Simulator v0.1.4-7" %} {% include download-badge.html file="dummy_simulator-0.1.4-7-devbuild.zip" label="Dummy Simulator v0.1.4-7" %}
+  {% include download-badge.html file="dummy_simulator-0.1.7-12-devbuild.tar.gz" label="Dummy Simulator v0.1.7-12" %} {% include download-badge.html file="dummy_simulator-0.1.7-12-devbuild.zip" label="Dummy Simulator v0.1.7-12" %}
   </div>
 </div>
 

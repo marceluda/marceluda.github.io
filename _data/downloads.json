@@ -1,6 +1,20 @@
 [
  {
   "name": "dummy_simulator",
+  "version": "0.1.7-12",
+  "files": [
+   {
+    "file": "dummy_simulator-0.1.7-12-devbuild.tar.gz",
+    "md5": "0e3baee3a0d6cd54b41a6b034f47652e"
+   },
+   {
+    "file": "dummy_simulator-0.1.7-12-devbuild.zip",
+    "md5": "f4a115c62a021e1eacfa28bac9297da7"
+   }
+  ]
+ },
+ {
+  "name": "dummy_simulator",
   "version": "0.1.4-7",
   "files": [
    {
@@ -24,6 +38,20 @@
    {
     "file": "dummy_simulator-0.1.2-4-devbuild.zip",
     "md5": "91b2923075618e2c1baeffe13ef9fdfb"
+   }
+  ]
+ },
+ {
+  "name": "lock_in+pid",
+  "version": "2.2.20-39",
+  "files": [
+   {
+    "file": "lock_in+pid-2.2.20-39-devbuild.tar.gz",
+    "md5": "32ea8b4bbad7e64624dd87ac3197fc92"
+   },
+   {
+    "file": "lock_in+pid-2.2.20-39-devbuild.zip",
+    "md5": "cdf922409b83f16061e5f99355800a3a"
    }
   ]
  },
@@ -141,6 +169,20 @@
  },
  {
   "name": "lock_in+pid_harmonic",
+  "version": "2.3.35-79",
+  "files": [
+   {
+    "file": "lock_in+pid_harmonic-2.3.35-79-devbuild.tar.gz",
+    "md5": "86d195309d5583c1e5fe4a5028487078"
+   },
+   {
+    "file": "lock_in+pid_harmonic-2.3.35-79-devbuild.zip",
+    "md5": "c8d5a60786c4010032cfd7d02d0a6468"
+   }
+  ]
+ },
+ {
+  "name": "lock_in+pid_harmonic",
   "version": "2.3.33-76",
   "files": [
    {
@@ -234,6 +276,20 @@
    {
     "file": "lock_in+pid_harmonic-0.3.11-17-devbuild.zip",
     "md5": "d356dcb603b9fb3932b943adaed881ce"
+   }
+  ]
+ },
+ {
+  "name": "lock_in+pid_harmonic2",
+  "version": "2.4.18-33",
+  "files": [
+   {
+    "file": "lock_in+pid_harmonic2-2.4.18-33-devbuild.tar.gz",
+    "md5": "61568a390b213160e9111d6659449668"
+   },
+   {
+    "file": "lock_in+pid_harmonic2-2.4.18-33-devbuild.zip",
+    "md5": "8c2020faad6420dbdbfa05f6bf8c8e3d"
    }
   ]
  },
@@ -337,6 +393,20 @@
  },
  {
   "name": "lock_in+pid_harmonic_hf",
+  "version": "2.3.25-31",
+  "files": [
+   {
+    "file": "lock_in+pid_harmonic_hf-2.3.25-31-devbuild.tar.gz",
+    "md5": "a3607c306acc52d969ab99700cbc30e9"
+   },
+   {
+    "file": "lock_in+pid_harmonic_hf-2.3.25-31-devbuild.zip",
+    "md5": "0906676031e958199e83f310933674dc"
+   }
+  ]
+ },
+ {
+  "name": "lock_in+pid_harmonic_hf",
   "version": "2.3.23-29",
   "files": [
    {
@@ -435,6 +505,20 @@
  },
  {
   "name": "lock_in+pid_plus",
+  "version": "2.2.4-24",
+  "files": [
+   {
+    "file": "lock_in+pid_plus-2.2.4-24-devbuild.tar.gz",
+    "md5": "1fadfe7f3bb8e4b640f8f22788be5a15"
+   },
+   {
+    "file": "lock_in+pid_plus-2.2.4-24-devbuild.zip",
+    "md5": "abbce44f295ecd6c03eef596f9ef4061"
+   }
+  ]
+ },
+ {
+  "name": "lock_in+pid_plus",
   "version": "2.2.2-22",
   "files": [
    {
@@ -458,6 +542,20 @@
    {
     "file": "lock_in+pid_plus-2.2.0-18-devbuild.zip",
     "md5": "17733e8d822c6c044da854d20102ad2c"
+   }
+  ]
+ },
+ {
+  "name": "lock_in+pid_square",
+  "version": "2.0.14-25",
+  "files": [
+   {
+    "file": "lock_in+pid_square-2.0.14-25-devbuild.tar.gz",
+    "md5": "f64460ed1f8e99dbc448414989c91bc6"
+   },
+   {
+    "file": "lock_in+pid_square-2.0.14-25-devbuild.zip",
+    "md5": "d66a6afc5783329adbee935058ceb6ad"
    }
   ]
  },
@@ -552,6 +650,20 @@
    {
     "file": "rp_dummy.zip",
     "md5": "720ea33dec5d9f25a014f6ab18118fdb"
+   }
+  ]
+ },
+ {
+  "name": "scope++",
+  "version": "1.1.4-8",
+  "files": [
+   {
+    "file": "scope++-1.1.4-8-devbuild.tar.gz",
+    "md5": "5e9892e1d0d2c453316c5f1a44a09039"
+   },
+   {
+    "file": "scope++-1.1.4-8-devbuild.zip",
+    "md5": "ddcb253e6bcc259ac93884fbedf27281"
    }
   ]
  },
